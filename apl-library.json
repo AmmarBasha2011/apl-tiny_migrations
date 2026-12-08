@@ -1,0 +1,20 @@
+{
+  "name": "tiny_migrations",
+  "package": "tiny-migrations",
+  "version": "1.0.0",
+  "title": "مكتبة tiny_migrations للغة APL",
+  "description": "مكتبة tiny_migrations للغة APL. كلمات عربية للغة APL تلف حزمة tiny_migrations.",
+  "entry": "tiny_migrations_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tiny-migrations"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tiny_migrations"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tiny_migrations"
+}
